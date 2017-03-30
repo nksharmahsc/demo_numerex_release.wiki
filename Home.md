@@ -1,13 +1,13 @@
-#Numerex Relase Github Flow (Stratergy)
+# Numerex Relase Github Flow (Stratergy)
 
 * Create a new git branch or clone from  github repository
 
-###New github branch 
+### New github branch 
 
-*local
-'''git init 
+* local
+''' git init 
 
-*clone 
+* clone 
 git clone --url 
 
 let create a new branch 
