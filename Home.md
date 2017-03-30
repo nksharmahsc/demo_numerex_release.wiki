@@ -5,26 +5,26 @@
 ### New github branch 
 
 * local
-''' git init 
+> git init 
 
 * clone 
-git clone --url 
+? git clone --url 
 
-let create a new branch 
+### Let create a new branch 
 
-1. Created new branch at github 
+* Created new branch at github 
 
 https://github.com/nksharmahsc/demo_numerex_release.git
 
-clone it locally
+* clone it locally
 
-git clone https://github.com/nksharmahsc/demo_numerex_release.git
+> git clone https://github.com/nksharmahsc/demo_numerex_release.git
 
-Now this will create a new repo with only one branch (master)
+#### Now this will create a new repo with only one branch (master)
 
 
-To check the current branch 
-use 
+### To check the current branch 
+ _USE_ 
 	git branch 
 
 To create a new branch from master ,go to master branch and create new branch develop
