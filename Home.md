@@ -30,8 +30,8 @@ https://github.com/nksharmahsc/demo_numerex_release.git
 To create a new branch from master ,go to master branch and create new branch develop
 
 > git checkout master
-> git pull
-> git branch develop
+ git pull
+ git branch develop
 
 
 Now suppose we have a feature to be release for our product v1.0 and the feature is like create a new text file with your name
